@@ -63,7 +63,7 @@ footer a { margin-right: 1rem; }
   letter-spacing: -.045em;
   font-weight: 500;
 }
-.profile header + p { font-size: 1.3rem; margin-bottom: 1.5rem; }
+.profile:not(.privacy) header + p { font-size: 1.3rem; margin-bottom: 1.5rem; }
 .profile a { text-underline-offset: .2em; text-decoration-thickness: 1px; }
 .profile a:hover { text-decoration-thickness: 2px; }
 .profile footer {
@@ -77,6 +77,18 @@ footer a { margin-right: 1rem; }
 }
 .profile footer a { margin: 0; }
 .profile footer span { color: #00a6cf; }
+.privacy {
+  --banner: clamp(6rem, 15vh, 9rem);
+  --size: clamp(6rem, 22vw, 8rem);
+  --muted: #476573;
+  overflow-wrap: anywhere;
+}
+.privacy main { max-width: 40rem; text-align: left; }
+.privacy header { text-align: center; }
+.privacy header a { display: block; width: fit-content; margin: auto; border-radius: 50%; }
+.privacy h1 { font-size: clamp(2rem, 6vw, 3rem); text-wrap: balance; }
+.privacy h2 { color: var(--accent); font-size: 1.45rem; line-height: 1.25; }
 @media (prefers-color-scheme: dark) {
   .profile { --ink: #f6fbfc; --paper: #102b37; --accent: #6ddff6; --rule: #355769; }
+  .privacy { --muted: #b3cdd7; }
 }
