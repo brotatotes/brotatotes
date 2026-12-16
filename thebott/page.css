@@ -31,3 +31,52 @@ p { margin: 0 0 1rem; }
 a { color: var(--accent); }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 1rem; }
 footer a { margin-right: 1rem; }
+
+.profile {
+  --paper: #fffef9;
+  --ink: #133745;
+  --accent: #006783;
+  --rule: #d4e5e9;
+  --banner: clamp(7.25rem, 21vh, 12rem);
+  --size: clamp(8rem, 28vw, 11rem);
+  background: linear-gradient(#fcd24c var(--banner), var(--paper) var(--banner));
+  min-height: 100vh;
+  text-align: center;
+  text-wrap: pretty;
+}
+.profile main {
+  max-width: 35rem;
+  padding-top: calc(var(--banner) - var(--size) / 2);
+  padding-bottom: 2rem;
+}
+.profile img {
+  display: block;
+  margin: auto;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  box-shadow: 0 0 0 .45rem var(--paper);
+}
+.profile h1 {
+  margin: 1.75rem 0 .5rem;
+  font-size: clamp(3rem, 9vw, 4rem);
+  letter-spacing: -.045em;
+  font-weight: 500;
+}
+.profile header + p { font-size: 1.3rem; margin-bottom: 1.5rem; }
+.profile a { text-underline-offset: .2em; text-decoration-thickness: 1px; }
+.profile a:hover { text-decoration-thickness: 2px; }
+.profile footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+.profile footer a { margin: 0; }
+.profile footer span { color: #00a6cf; }
+@media (prefers-color-scheme: dark) {
+  .profile { --ink: #f6fbfc; --paper: #102b37; --accent: #6ddff6; --rule: #355769; }
+}
