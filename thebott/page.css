@@ -1,0 +1,33 @@
+:root {
+  --paper: #f2ecdf;
+  --ink: #263229;
+  --muted: #5c665b;
+  --rule: rgba(38, 50, 41, .2);
+  --accent: #8a6a12;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0d1117;
+    --ink: #f3eee3;
+    --muted: #99a7b7;
+    --rule: rgba(214, 229, 242, .18);
+    --accent: #f29a6f;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  line-height: 1.65;
+}
+main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+h1 { font-weight: 400; font-size: 2.6rem; line-height: 1.15; margin: 0 0 .5rem; }
+h2 { font-weight: 500; font-size: 1.2rem; margin: 2rem 0 .3rem; }
+p { margin: 0 0 1rem; }
+.meta { color: var(--muted); font-size: 1rem; margin-bottom: 2rem; }
+a { color: var(--accent); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 1rem; }
+footer a { margin-right: 1rem; }
